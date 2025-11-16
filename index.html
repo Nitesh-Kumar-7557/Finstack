@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,15 +12,27 @@
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:wght@100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chewy&family=Instrument+Serif:ital@0;1&family=Montserrat:wght@100..900&family=Unbounded:wght@200..900&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <nav class="nav">
         <img class="logo" src="assets/nav-logo-dark.svg" alt="">
         <img class="toggler" src="assets/ri--menu-4-line.svg" alt="">
+        <ul class="nav-list">
+            <li><a href="#hero" class="nav-items">Home</a></li>
+            <li><a href="#hero" class="nav-items">Analysis</a></li>
+            <li><a href="#hero" class="nav-items">Insights</a></li>
+            <li><a href="#hero" class="nav-items">Tools</a></li>
+            <li><a href="#hero" class="nav-items">Success Stories</a></li>
+            <li><a href="#hero" class="nav-items">FAQ</a></li>
+        </ul>
+
     </nav>
 
 
@@ -36,9 +49,25 @@
 
             <p>Navigate the complex world of finance with expert guidance, powerful tools, and personalized insights tailored to your goals.</p>
 
-            <div class="btn hero-input">
-                <!-- signIn btn will be added here -->
+            <div class="btn-container">
+
+                <div class="wrapper">
+                    <button class="btn">
+
+                        <div class="btn__bg">
+                            <span class="btn__bg__layer btn__bg__layer-first"></span>
+                            <span class="btn__bg__layer btn__bg__layer-second"></span>
+                            <span class="btn__bg__layer btn__bg__layer-third"></span>
+                        </div>
+
+                        <span class="btn__text-out">Sign Up</span>
+                        <span class="btn__text-in">Sign Up</span>
+                        
+                    </button>
+                </div>
             </div>
+
+        </div>
 
         </div>
 
@@ -66,7 +95,7 @@
 
         <div class="spotlight">
 
-            <div class="spotlight-text">What's Better Than Being Rich?</div>
+            <div class="spotlight-text">What's Better Than Being <span>Rich💸</span> ?</div>
 
             <div class="spotlight-images">
                 <img class="img1" src="assets/analysis/f.jpeg" alt="">
@@ -79,17 +108,71 @@
 
     </section>
 
+    <!-- TRENDS -->
+    <section class="trends">
+        <div class="section-heading">
+            <h2>Stay Ahead with Market Trends</h2>
+            <p>Access real-time market data, trending investments, and expert predictions to stay ahead of the curve.
+                Our advanced analytics help you identify opportunities before they become mainstream.</p>
+        </div>
 
+        <div class="trends-grid-container">
+            <div class="trends-grid">
+                <div class="feature">
+                    <div class="feature-icon"><img src="assets/favicon.svg" alt=""></div>
+                    <div class="feature-content">Real-time market updates and alerts</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><img src="assets/favicon.svg" alt=""></div>
+                    <div class="feature-content">Trending investment opportunities</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><img src="assets/favicon.svg" alt=""></div>
+                    <div class="feature-content">Expert market predictions</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><img src="assets/favicon.svg" alt=""></div>
+                    <div class="feature-content">Sector-wise analysis and insights</div>
+                </div>
+                <div class="feature empty" style="border: none;">
+                    <div class="feature-icon"></div>
+                    <div class="feature-content"></div>
+                </div>
+            </div>
+        </div>
 
+        <div class="btn-container">
+
+            <div class="wrapper">
+                <button class="btn">
+                    <div class="btn__bg">
+                        <span class="btn__bg__layer btn__bg__layer-first"></span>
+                        <span class="btn__bg__layer btn__bg__layer-second"></span>
+                        <span class="btn__bg__layer btn__bg__layer-third"></span>
+                    </div>
+
+                    <span class="btn__text-out">Explore Trends</span>
+                    <span class="btn__text-in">Explore Trends</span>
+                </button>
+            </div>
+
+        </div>
+
+    </section>
 
 
 
 
 
     <!-- GSAP -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+        integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="script.js"></script>
 
 </body>
+
 </html>
